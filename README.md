@@ -1,2 +1,0 @@
-# pythontraning
-python
